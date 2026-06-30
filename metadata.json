@@ -1,0 +1,6 @@
+{
+  "name": "Wirtschaftsakademie Wien – BI Quiz & Lernassistent",
+  "description": "Ein interaktiver Quiz- und Lernassistent für den Kurs 'Business Intelligence – Teil 3: Organisation, Strategie und Governance'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
